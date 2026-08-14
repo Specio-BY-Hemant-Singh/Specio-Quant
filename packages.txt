@@ -1,0 +1,2 @@
+# Streamlit Cloud system packages (apt-get)
+# Empty for MVP — all deps are pip-installable.

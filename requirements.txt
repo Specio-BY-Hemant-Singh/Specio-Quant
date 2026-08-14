@@ -1,0 +1,37 @@
+# Atlas Quant v1.1 — Streamlit Cloud requirements
+# All data is REAL (no synthetic). Optional LLM deps degrade gracefully.
+
+# Core
+streamlit>=1.36
+numpy>=1.26
+pandas>=2.1
+polars>=0.20
+pyarrow>=14.0
+
+# Data — all real sources, no synthetic
+yfinance>=0.2.40
+requests>=2.31
+
+# Math / Optimization
+scipy>=1.11
+cvxpy>=1.5
+scikit-learn>=1.4
+
+# Visualization
+plotly>=5.20
+matplotlib>=3.8
+
+# Econometrics
+statsmodels>=0.14
+arch>=6.3
+
+# v1.0 — ML (optional but recommended)
+lightgbm>=4.0
+
+# v1.0 — Explainability (optional)
+shap>=0.44
+
+# v1.1 — LLM providers (all optional, graceful fallback)
+openai>=1.30
+anthropic>=0.30
+google-generativeai>=0.5
