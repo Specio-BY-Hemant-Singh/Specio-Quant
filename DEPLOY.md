@@ -6,9 +6,9 @@
 cd portfolio-optimizer-mvp
 git init
 git add .
-git commit -m "Atlas Quant v0.1 — MVP"
+git commit -m "Specio-Quant v0.1 — MVP"
 # Create a new public repo on GitHub, then:
-git remote add origin https://github.com/<your-username>/atlas-quant.git
+git remote add origin https://github.com/<your-username>/specio.git
 git branch -M main
 git push -u origin main
 ```
@@ -20,13 +20,13 @@ git push -u origin main
 1. Go to **https://share.streamlit.io** and sign in with GitHub
 2. Click **"New app"**
 3. Fill in:
-   - **Repository:** `<your-username>/atlas-quant`
+   - **Repository:** `<your-username>/specio-quant`
    - **Branch:** `main`
    - **Main file path:** `streamlit_app.py`
-   - **App URL:** pick any (e.g. `atlas-quant-mvp.streamlit.app`)
+   - **App URL:** pick any (e.g. `specio-quant.streamlit.app`)
 4. Click **Deploy**
 5. Wait ~3-5 min for it to install dependencies from `requirements.txt`
-6. You'll get a public URL like `https://atlas-quant-mvp.streamlit.app`
+6. You'll get a public URL like `https://specio-quant.streamlit.app`
 
 ## Step 3 (optional): Set secrets for production data
 

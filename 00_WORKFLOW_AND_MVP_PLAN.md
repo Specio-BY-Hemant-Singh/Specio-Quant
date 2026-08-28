@@ -1,6 +1,6 @@
 # Portfolio Optimizer + Risk Dashboard — SSS-Tier Build
 
-> **Codename:** *Atlas Quant* (placeholder — rename freely)
+> **Codename:** *Specio-Quant*
 > **Audience:** Quant analysts, buy-side investment firms, prop shops, family offices — **India-first** (NSE/BSE equities + crypto + Indian risk-free rate)
 > **Goal:** Open-source, institution-grade portfolio construction + risk analytics platform
 > **MVP target:** 3–4 days, then a 4–6 week hardening pass

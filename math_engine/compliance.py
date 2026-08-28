@@ -1,12 +1,12 @@
 """Pre-trade compliance / limit monitoring engine.
 
-The Aladdin Risk Radar analog, built as a pure-Python engine that:
+Institutional risk-radar analog, built as a pure-Python engine that:
 1. Defines a portfolio + proposed trade
 2. Simulates post-trade state ("what-if")
 3. Evaluates every active rule
 4. Returns PASS / SOFT_BREACH / HARD_BREACH with audit trail
 
-Reference: Aladdin Risk Radar docs, pre-trade compliance whitepapers,
+Reference: institutional risk-radar patterns, pre-trade compliance whitepapers,
 XQRiskCore-open (XiaoyuQian829).
 
 Rule categories (institutional standard):

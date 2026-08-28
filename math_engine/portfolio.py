@@ -1,7 +1,7 @@
 """Multi-portfolio management: house views, sleeves, aggregation.
 
-Aladdin manages thousands of portfolios simultaneously. We can't compete on
-scale, but we can provide the abstractions:
+Institutional platforms manage thousands of portfolios simultaneously. We
+can't compete on scale, but we can provide the abstractions:
 - Parent/child portfolios (model portfolio + sleeves)
 - House views (centralized analyst views feed Black-Litterman)
 - Sleeve aggregation

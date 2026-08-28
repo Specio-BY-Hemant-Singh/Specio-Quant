@@ -1,4 +1,4 @@
-# Atlas Quant v1.1 — Streamlit Cloud requirements
+# Specio-Quant v1.1 — Streamlit Cloud requirements
 # All data is REAL (no synthetic). Optional LLM deps degrade gracefully.
 
 # Core
